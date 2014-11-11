@@ -1,10 +1,10 @@
-## Introduction
+#### Introduction
 Here's some text to fill this in. 
 
-## Concept
+#### Concept
 Why this thing is awesome,etc.
 
-## Team
+#### Team
 The great people behind the project.
 
-## etc
+#### etc
