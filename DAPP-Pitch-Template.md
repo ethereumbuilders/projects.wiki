@@ -1,5 +1,3 @@
-#DAPP Pitch Template A
-
 ###1. Vision
 *Describe your idea. What's your vision? __Why__ are you passionated about this idea?*
 
